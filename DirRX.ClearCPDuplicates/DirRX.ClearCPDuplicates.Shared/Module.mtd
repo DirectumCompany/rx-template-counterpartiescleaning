@@ -82,7 +82,7 @@
         {
           "Name": "entityList",
           "ParameterType": "global::System.Collections.Generic.List<global::Sungero.Domain.Shared.IEntity>",
-          "ParameterTypeFullName": "System.Collections.Generic.List"
+          "ParameterTypeFullName": "System.Collections.Generic.List`1[[Sungero.Domain.Shared.IEntity, Sungero.Domain.Shared]]"
         },
         {
           "Name": "assignmentType",
@@ -97,6 +97,7 @@
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "DirRX.ClearCPDuplicates",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "DirRX.ClearCPDuplicates.Server",
   "ServerNamespace": "DirRX.ClearCPDuplicates.Server",
   "SharedAssemblyName": "DirRX.ClearCPDuplicates.Shared",

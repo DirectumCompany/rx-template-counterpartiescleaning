@@ -37,9 +37,11 @@
   "IsolatedAssemblyName": "DirRX.ClearCPDuplicatesTemplate.Isolated",
   "IsolatedNamespace": "DirRX.ClearCPDuplicatesTemplate.Isolated",
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "DirRX",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "DirRX.ClearCPDuplicatesTemplate",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "DirRX.ClearCPDuplicatesTemplate.Server",
   "ServerNamespace": "DirRX.ClearCPDuplicatesTemplate.Server",
   "SharedAssemblyName": "DirRX.ClearCPDuplicatesTemplate.Shared",
@@ -50,7 +52,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",
